@@ -63,7 +63,7 @@ Computer Engineer · Web Developer · Founder of GXJ Technologies
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/gabrielgutz18/Sky-Hopper"><img alt="Sky-Hopper" src="https://github-readme-stats.vercel.app/api/pin/?username=gabrielgutz18&repo=Sky-Hopper&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&icon_color=3fb950&description_lines_count=2" width="100%" /></a></td>
 <td width="33%" valign="top"><a href="https://github.com/gabrielgutz18/bagsakanveggies"><img alt="bagsakanveggies" src="https://github-readme-stats.vercel.app/api/pin/?username=gabrielgutz18&repo=bagsakanveggies&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&icon_color=3fb950&description_lines_count=2" width="100%" /></a></td>
-<td width="33%" valign="top"><a href="https://github.com/gabrielgutz18/SheeProj"><img alt="SheeProj" src="https://github-readme-stats.vercel.app/api/pin/?username=gabrielgutz18&repo=SheeProj&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&icon_color=3fb950&description_lines_count=2" width="100%" /></a></td>
+
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://github.com/gabrielgutz18/GabrielPort"><img alt="GabrielPort" src="https://github-readme-stats.vercel.app/api/pin/?username=gabrielgutz18&repo=GabrielPort&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9&icon_color=3fb950&description_lines_count=2" width="100%" /></a></td>

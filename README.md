@@ -23,10 +23,9 @@ Computer Engineer · Web Developer · Founder of GXJ Technologies
 <br/>
 
 <!-- ───────────── CONTRIBUTIONS ───────────── -->
-### Contributions
-
 <p align="center">
-  <img alt="Contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=gabrielgutz18&bg_color=0d1117&color=c9d1d9&line=3fb950&point=3fb950&area=true&area_color=3fb950&hide_border=true&title_color=c9d1d9" width="100%" />
+  <!-- Built daily by .github/workflows/heatmap.yml -->
+  <img alt="Contribution heatmap" src="./assets/heatmap.svg" width="100%" />
 </p>
 
 <p align="center">
